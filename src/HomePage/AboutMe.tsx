@@ -10,13 +10,21 @@ const AboutMe = () => {
         <IonRow className="section-margin-desc">
           <IonCol size="12" sizeMd="6">
             <h4 className="aboutme">
-              Experienced in tackling complex problems and delivering innovative solutions. Skilled
-              in algorithms and data structures
+              I'm a Backend Software Engineer with over <span className="impWord">7 years</span> of
+              experience designing and building scalable, high-performance applications. Throughout
+              my career, I've worked across fintech and enterprise environments, developing
+              distributed systems that prioritize reliability, performance, and maintainability. I
+              enjoy turning complex business requirements into robust software solutions and
+              continuously improving the systems I work on.
               <br />
               <br />
-              Possesses <span className="impWord">4 years</span> of Software development experience working in
-              large and small organisations across a range of sectors, including E-commerce,
-              Finance, and Marketing.
+              My expertise
+              lies in Java, Spring Boot, microservices, distributed systems, REST APIs, and
+              event-driven architectures. I've worked with technologies such as Apache Kafka, Apache
+              Flink, Kubernetes, Docker, SQL and NoSQL databases, and cloud-native development
+              practices. I enjoy solving challenging engineering problems, optimizing system
+              performance, and building software that can scale to support millions of transactions
+              and users.
             </h4>
           </IonCol>
           <IonCol size="12" sizeMd="6">

@@ -13,6 +13,42 @@ const Experiences = () => {
           className="vertical-timeline-element--work"
           contentStyle={{ background: '#2f2b44', color: '#FFFFFF' }}
           contentArrowStyle={{ borderRight: '7px solid  #2f2b44' }}
+          date="Jan 2024 - Present"
+          iconStyle={{ background: '#ffffff' }}
+          icon={<img src={require(`../assets/images/apexon_logo.png`)} alt="apexon logo" />}
+        >
+          <h3>Software Engineer II</h3>
+
+          <h4>Apexon (Client: Goldman Sachs)</h4>
+          <IonCardContent className="content">
+            <ul>
+              <li>
+                Managed and enhanced a distributed, stateful stream-processing platform using Apache
+                Flink and Kafka, processing around 100M risk events daily and generating real-time
+                risk aggregations.
+              </li>
+              <li>
+                Engineered and stabilized data-intensive systems supporting multi-region deployments
+                (Americas, EMEA, APAC) across separate Kubernetes environments supporting multiple
+                business units, improving platform scalability and operational reliability.
+              </li>
+              <li>
+                Optimized risk breakdown APIs through database redesign, query optimization, and
+                caching strategies, reducing response times from 5 minutes to 1 minute and further
+                to under 50 seconds, handling multi- billion-record datasets.
+              </li>
+              <li>
+                Led a major dependency removal initiative involving architectural planning,
+                stakeholder coordination, and implementation across multiple upstream teams,
+                reducing operational risk and simplifying long- term platform maintenance.
+              </li>
+            </ul>
+          </IonCardContent>
+        </VerticalTimelineElement>
+        <VerticalTimelineElement
+          className="vertical-timeline-element--work"
+          contentStyle={{ background: '#2f2b44', color: '#FFFFFF' }}
+          contentArrowStyle={{ borderRight: '7px solid  #2f2b44' }}
           date="May 2021 - Aug 2022"
           iconStyle={{ background: '#ffffff' }}
           icon={<img src={require(`../assets/images/enqos-logo.png`)} alt="enqos logo" />}
@@ -23,22 +59,18 @@ const Experiences = () => {
           <IonCardContent className="content">
             <ul>
               <li>
-                Developed an E-commerce platform app that helps clients seamlessly manage product
-                subscriptions and maximize recurring payments, resulting in a 30% reduction in
-                customer churn.
+                Led and developed the backend for a comprehensive Subscription management system for
+                E-commerce merchants, seamlessly integrating Payment Gateway Services.
               </li>
               <li>
-                Achieved a remarkable 60% increase in client profit by implementing Automated
-                Dunning Management for smooth recovery of failed transactions.
+                Implemented Automated Dunning Management for smooth recovery of failed transactions,
+                achieving a 40% increase in customer retention by reducing subscription
+                cancellations.
               </li>
               <li>
-                Utilized AWS Kinesis for real-time monitoring of financial transactions, effectively
-                preventing fraudulent activities and safeguarding against potential losses,
-                resulting in a notable 20% reduction in fraudulent incidents.
-              </li>
-              <li>
-                Proficiently managed two additional applications, Sales Notifications and
-                Post-Purchase Services, leading to a notable boost in overall sales performance.
+                Engineered and developed KODIE, a digital gift messaging app, leveraging advanced
+                APIs and streamlined protocols for efficient message delivery, elevating the overall
+                gifting experience.
               </li>
             </ul>
           </IonCardContent>
@@ -57,17 +89,13 @@ const Experiences = () => {
           <IonCardContent className="content">
             <ul>
               <li>
-                Maintained backend development for the Kia website, ensuring smooth online bookings,
-                secure payments, and efficient management of model details.
+                Developed and maintained backend services for the Kia automotive e-commerce
+                platform, supporting online vehicle bookings, secure payment processing, and dynamic
+                model catalogue management.
               </li>
               <li>
-                Efficiently managed employee finances using an internal application, ensuring timely
-                updates for business-related travel and maintaining accurate payment records for
-                each employee.
-              </li>
-              <li>
-                Re-architected the employee expense management application by migrating from Angular
-                JS to Angular 2, reducing load times by 25% and improving overall system
+                Re-architected the employee expense management application by migrating from
+                AngularJS to Angular 2.8, reducing load times by 25% and improving overall system
                 responsiveness.
               </li>
             </ul>
@@ -87,8 +115,8 @@ const Experiences = () => {
           <IonCardContent className="content">
             <ul>
               <li>
-                Contributed to an agile team effort to enhance sales forecasting, leading to a
-                remarkable 30% reduction in forecast errors.
+                Contributed to an agile team effort to enhance sales forecasting, resulting in a 30%
+                reduction in forecast errors.
               </li>
               <li>
                 Streamlined data integration processes, ensuring seamless data flow between diverse

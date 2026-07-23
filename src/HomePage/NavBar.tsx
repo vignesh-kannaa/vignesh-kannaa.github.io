@@ -4,8 +4,7 @@ import './NavBar.css'
 import { useEffect, useRef, useState } from 'react'
 
 const NavBar = () => {
-  const cvPdf =
-    'https://drive.google.com/file/d/1QfvrtPrU2siehSNbwSYcCx5XiukvX7e_/view?usp=drive_link'
+  const cvPdf = 'https://drive.google.com/file/d/1wZc4Uk_mksWLA9OHIRHMksWirJFxpOlp/view?usp=sharing'
   const [selectedSection, setSelectedSection] = useState('')
   const observerRef = useRef<IntersectionObserver | null>(null)
 
