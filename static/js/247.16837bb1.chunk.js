@@ -1,2 +1,0 @@
-"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[247],{2247(e,t,o){var n=o(2108),r=o(7721),s=o(9384);o.d(t,["startStatusTap",0,()=>{const e=window;e.addEventListener("statusTap",()=>{(0,n.gv)(()=>{const t=e.innerWidth,o=e.innerHeight,i=document.elementFromPoint(t/2,o/2);if(!i)return;const a=(0,r.a)(i);a&&new Promise(e=>(0,s.c)(a,e)).then(()=>{(0,n.bN)(async()=>{a.style.setProperty("--overflow","hidden"),await(0,r.s)(a,300),a.style.removeProperty("--overflow")})})})})}])}}]);
-//# sourceMappingURL=247.16837bb1.chunk.js.map
