@@ -1,39 +1,36 @@
-# React-Ionic Portfolio Project  
-This is a portfolio project built using React and Ionic. It is a single-page application that showcases my skills and projects. The project is responsive and optimized for both desktop and mobile devices.
+# Vignesh Kannaa · Portfolio
 
-### Features
-Home page with introduction and links to projects
-Project pages with descriptions, technologies used, and links to the source code
-Responsive design using Ionic's CSS utilities and React's conditional rendering
+Personal portfolio: **https://vignesh-kannaa.github.io/**
 
-### Technologies Used
-React
-Ionic
-GitHub Pages
+Built with React 18, TypeScript and Vite. No UI framework, one CSS file, light/dark theme.
 
+## Visitor stats
 
-### Getting Started
-To run the project locally, follow these steps:
+Analytics run on [GoatCounter](https://www.goatcounter.com/) (cookie-less, so no consent banner needed).
 
-Clone the repository.   
+**View the stats: https://vigneshkannaa.goatcounter.com/**
 
-1.install dependencies  
+Besides page views, these events are tracked:
+
+| Event | When |
+|---|---|
+| `cv-download` | Someone opens the résumé |
+| `email-copied` | Someone copies the email address |
+
+## Editing content
+
+All text, jobs, projects and skills live in [`src/data/profile.ts`](src/data/profile.ts).
+Images are in `src/assets/media/` (WebP; keep new images under ~1 MB).
+
+## Commands
+
+```bash
 npm install
+npm run dev       # local dev server
+npm run build     # type-check + production build into dist/
+npm run deploy    # build and publish dist/ to the gh-pages branch
+```
 
-2.install ionic  
-    npm install -g @ionic/cli
-
-3.run the project  
-    npm start or ionic serve to start the development server.
-    
-Open http://localhost:3000 in your browser to view the app.
-
-
-Demo
-A live demo of the project is available at https://vignesh-kannaa.github.io/portfolio/
-
-### Screenshots
-![image](https://user-images.githubusercontent.com/67087280/219882093-350c2699-4f57-45b9-8879-ee0384d79171.png)
-![image](https://user-images.githubusercontent.com/67087280/219882118-92d47914-914e-490b-8949-e1e67ad57b2b.png)
-![image](https://user-images.githubusercontent.com/67087280/219882136-e8c0c9fd-8314-4b2b-a12d-a43f3e9b9d4f.png)
-
+The site is built for the root URL (`/`). This needs the GitHub repo to be named
+`vignesh-kannaa.github.io`. If it is still named `portfolio`, deploy with
+`BASE_PATH=/portfolio/ npm run deploy`.
